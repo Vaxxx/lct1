@@ -1,0 +1,36 @@
+package ng.com.createsoftware.authservice.enums;
+
+
+public enum PermissionType {
+
+    USER_CREATE,
+    USER_UPDATE,
+    USER_DELETE,
+    USER_VIEW,
+
+    USER_PASSWORD_RESET,
+    USER_LOCK,
+    USER_UNLOCK,
+    USER_ENABLE,
+    USER_DISABLE,
+
+    ROLE_CREATE,
+    ROLE_UPDATE,
+    ROLE_DELETE,
+    ROLE_VIEW,
+
+    MEDIA_UPLOAD,
+    MEDIA_DELETE,
+    MEDIA_VIEW,
+
+    EVENT_CREATE,
+    EVENT_UPDATE,
+    EVENT_DELETE,
+    EVENT_VIEW,
+
+    DONATION_CREATE,
+    DONATION_VIEW,
+    DONATION_MANAGE,
+
+    SYSTEM_ADMIN
+}
